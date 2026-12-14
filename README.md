@@ -24,3 +24,4 @@ Estudante de **Desenvolvimento de Sistemas no SENAI**.
 
 ### 📊 Contribuições
 ![Snake animation](https://raw.githubusercontent.com/Jp-devtech/Jp-devtech/output/github-contribution-grid-snake-dark.svg)
+
